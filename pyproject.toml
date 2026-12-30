@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "economize"
+version = "0.2.0"
+description = "Pure-PyTorch Blackwell FP8 CUDAGraph LLM Engine, Sub-5ms Pinned-DMA Expert Hot-Swap, and Zero-Copy GGML/llama.cpp White-Box Bridge."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+keywords = [
+    "pytorch",
+    "fp8",
+    "cudagraph",
+    "blackwell",
+    "qwen3",
+    "lora",
+    "moe",
+    "hotswap",
+    "gguf",
+    "llama-cpp",
+    "nvml",
+]
+dependencies = [
+    "torch>=2.5.0",
+    "safetensors>=0.4.0",
+    "tokenizers>=0.19.0",
+    "numpy>=1.24.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Benoai/Economize"
+Repository = "https://github.com/Benoai/Economize.git"
+Issues = "https://github.com/Benoai/Economize/issues"
+
+[tool.setuptools.packages.find]
+include = ["economize*"]

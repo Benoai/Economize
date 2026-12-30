@@ -1,0 +1,29 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments & build artifacts
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Model weights & binary checkpoints (never commit large weights)
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
